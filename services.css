@@ -1,0 +1,58 @@
+:focus-visible{outline:3px solid #ffb699;outline-offset:5px}
+.hero h1,.service h1{font-size:clamp(42px,5.95vw,88px);line-height:1.02;letter-spacing:-.058em}
+.hero h1 .period{color:var(--orange);font:inherit;letter-spacing:inherit}
+.hero .badge{margin-bottom:24px}
+.hero-grid>div>p,.service p,#contact p,.agency p,.scope li{color:#c5cde4;line-height:1.65;max-width:62ch}
+.hero-grid>div>p{font-size:clamp(17px,1.32vw,21px)}
+#main .btn.primary{background:#ff977a;color:#101425;border-color:transparent;font-weight:700}
+#main .btn.primary:hover{background:#ffb29a;color:#101425}
+.feature{display:block;background:#131c35;border:1px solid #ffffff40;box-shadow:0 22px 70px #02051388;border-radius:14px;overflow:hidden}
+.feature img{display:block;width:100%;aspect-ratio:1.55;object-fit:cover;object-position:top}
+.feature span{padding:20px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;color:#ffad95;font-size:15px}
+.feature strong{font:600 21px 'Space Grotesk',sans-serif;color:var(--ink)}
+.feature:hover{border-color:var(--orange)}
+#services h2,#contact h2{font-size:clamp(36px,5vw,74px);letter-spacing:-.055em;line-height:1.1}
+.offers,.scope{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw;margin-top:44px}
+.offers h3,.scope h3,.agency h3{font-size:clamp(21px,2vw,30px);letter-spacing:-.035em;line-height:1.2}
+.offers h3{margin-bottom:20px}
+.offers a,.scope a{display:block;padding:17px 0;border-bottom:1px solid var(--line)}
+.offers a:hover,.scope a:hover{color:#ffad95}
+.agency{margin-top:56px;border-left:3px solid var(--orange);padding:6px 0 6px 26px}
+.agency p,#contact p,.scope p{margin:18px 0;font-size:18px}
+.agency a,#contact p a,.about-box p a,.scope a{color:#ffad95;text-decoration:underline;text-underline-offset:4px}
+#contact p a{overflow-wrap:anywhere}
+.service .scope{grid-template-columns:1.6fr 1fr;align-items:start;gap:7vw;margin-top:0}
+.scope h2{font-size:clamp(30px,3vw,48px);letter-spacing:-.045em;line-height:1.12}
+.scope h3{margin:36px 0 15px}
+.scope li{list-style:disc;margin:12px 0 12px 20px;font-size:18px}
+.scope li::marker{color:var(--orange)}
+.scope aside{padding:26px;background:#11192f;border:1px solid var(--line);border-radius:12px}
+.scope aside h2{font-size:26px;margin-top:0}
+@media(max-width:960px){
+  .offers{grid-template-columns:1fr;gap:36px}
+  .service .scope{grid-template-columns:1fr}
+  .hero .badge{letter-spacing:0;font-size:11px}
+}
+@media(max-width:768px){
+  .hero h1,.service h1{font-size:clamp(36px,12vw,74px)}
+  .feature span{padding:16px}
+  .service .scope{margin-top:0}
+  .scope aside{padding:18px}
+  .hero .hero-actions .btn{flex:1 1 auto}
+}
+.code-ambient{opacity:.32}
+@media(min-width:1100px){
+  #projects .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+.short-role{padding:10px 0 24px;color:var(--muted);font-size:15px}
+.service .hero h1{font-size:clamp(38px,5.4vw,82px);text-wrap:balance}
+.service .badge{width:fit-content}
+.service .badge:hover{color:#ffad95}
+.service .scope{border-block:1px solid var(--line);padding-block:clamp(42px,6vw,94px)}
+.service .scope aside{background:linear-gradient(130deg,#172746cf,#201d3fc9)}
+.service .scope aside a{line-height:1.45}
+.service #contact{padding-block:clamp(52px,7vw,110px)}
+@media(max-width:768px){
+  .service .hero h1{font-size:clamp(32px,10.3vw,66px)}
+}
