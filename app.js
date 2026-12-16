@@ -77,6 +77,22 @@
 
     // Add gentle pointer depth where a mouse or trackpad is available.
     if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      const art = document.querySelector('.hero-art');
+      art?.addEventListener('pointermove', event => {
+        const rect = art.getBoundingClientRect();
+        const x = (event.clientX - rect.left) / rect.width - 0.5;
+        const y = (event.clientY - rect.top) / rect.height - 0.5;
+        art.querySelectorAll('.stack-layer').forEach((layer, index) => {
+          const depth = (index + 1) * 7;
+          layer.style.translate = `${x * depth}px ${y * depth}px`;
+        });
+        art.style.setProperty('--pointer-x', `${(x + 0.5) * 100}%`);
+        art.style.setProperty('--pointer-y', `${(y + 0.5) * 100}%`);
+      });
+      art?.addEventListener('pointerleave', () => {
+        art.querySelectorAll('.stack-layer').forEach(layer => { layer.style.translate = ''; });
+      });
+
       document.querySelectorAll('.project').forEach(card => {
         card.addEventListener('pointermove', event => {
           const rect = card.getBoundingClientRect();
@@ -91,6 +107,13 @@
         card.addEventListener('pointerleave', () => card.classList.remove('is-pointing'));
       });
     }
+
+    // Let the three layers finish their entrance before their slower idle drift.
+    const heroArt = document.querySelector('.hero-art');
+    const finalLayer = heroArt?.querySelector('.layer-front');
+    finalLayer?.addEventListener('animationend', event => {
+      if (event.animationName === 'card-assemble-front') heroArt.classList.add('scene-settled');
+    });
 
     const updateProgress = () => {
       const scrollable = document.documentElement.scrollHeight - window.innerHeight;

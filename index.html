@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Senior PHP &amp; WordPress Developer | Jitendra Chouhan</title>
     <meta name="description" content="Hire Jitendra Chouhan for custom WordPress sites, PHP applications, MLS integrations and ongoing support for businesses and digital agencies worldwide.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jitendra Chouhan | Senior Software Engineer &amp; PHP Developer">
+    <meta name="twitter:description" content="9+ years building and improving business applications, PHP platforms and API integrations.">
     <meta name="theme-color" content="#0b1022">
     <meta property="og:title" content="Senior PHP &amp; WordPress Developer | Jitendra Chouhan">
     <meta property="og:description" content="Hire Jitendra Chouhan for custom WordPress sites, PHP applications, MLS integrations and ongoing support for businesses and digital agencies worldwide.">
@@ -26,6 +29,118 @@
     <meta property="og:image" content="https://optimistdearth.com/images/somirealty.com.png">
     <link rel="stylesheet" href="services.css">
     <script defer src="inquiry.js"></script>
+    <style>
+        .workflow-context{min-width:0}
+        .workflow-context .workflow-note{margin-top:20px}
+        .hero .editorial-heading {
+            font-size: clamp(2.25rem, 5.2vw, 5.5rem);
+            white-space: nowrap;
+            letter-spacing: -.065em;
+        }
+        .hero .editorial-heading em {
+            font-family: Georgia, serif;
+            font-weight: 400;
+            color: var(--orange);
+        }
+        .hero .hero-intro { font-size: 1rem; line-height: 1.7; }
+        #projects .featured-project {
+            grid-column: 1 / -1;
+            display: grid;
+            grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+            align-items: center;
+            gap: clamp(1rem, 4vw, 3.5rem);
+            padding: clamp(1rem, 2.4vw, 2rem);
+        }
+        .featured-project > a.project-thumbnail { margin: 0; }
+        .featured-project .project-thumbnail > img {
+            height: auto;
+            aspect-ratio: 16 / 10;
+        }
+        .featured-project h3 {
+            font-family: Georgia, serif;
+            font-size: clamp(1.8rem, 3.7vw, 3.5rem);
+            line-height: 1.05;
+        }
+        .featured-project .feature-category {
+            color: var(--orange);
+            font-size: .75rem;
+            font-weight: 700;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+        }
+        .featured-project .feature-copy p { max-width: 46ch; }
+        .featured-project .feature-link { text-decoration: underline; text-underline-offset: .25em; }
+        @media (max-width: 768px) {
+            #projects .featured-project { grid-template-columns: minmax(0, 1fr); }
+            .hero .editorial-heading { font-size: clamp(1.8rem, 8vw, 3.75rem); }
+        }
+
+        #skills .phase-jump {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .55rem;
+            margin: 0 0 2rem;
+            padding: 0;
+            list-style: none;
+        }
+        #skills .phase-jump a {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            padding: .45rem .9rem;
+            border: 1px solid #75baff60;
+            border-radius: 999px;
+            color: var(--ink);
+            background: #15243f;
+        }
+        #skills .phase-jump a:is(:hover, :focus-visible) {
+            border-color: #75baff;
+            background: #244269;
+        }
+        #skills .sdlc-step { scroll-margin-top: 7rem; }
+        @media (prefers-reduced-motion: no-preference) {
+            #skills .sdlc-step { scroll-margin-top: max(7rem, 42vh); }
+        }
+        #skills .sdlc-step:target .sdlc-card,
+        #skills .sdlc-step:focus-visible .sdlc-card {
+            outline: 2px solid var(--phase);
+            outline-offset: 3px;
+        }
+        @media (prefers-reduced-motion: no-preference) {
+            #skills .phase-jump a {
+                transition: translate .3s ease, background-color .3s ease, border-color .3s ease;
+            }
+            #skills .sdlc-card {
+                transition: translate .45s cubic-bezier(.16, 1, .3, 1), border-color .3s, box-shadow .35s;
+            }
+            #skills .sdlc-scene,
+            #skills .sdlc-handoff i {
+                transition: translate .5s cubic-bezier(.16, 1, .3, 1);
+            }
+            .featured-project .feature-link {
+                display: inline-block;
+                transition: translate .35s cubic-bezier(.16, 1, .3, 1), color .25s;
+            }
+            @media (hover: hover) and (pointer: fine) {
+                #skills .phase-jump a:hover { translate: 0 -3px; }
+                #skills .sdlc-card:hover { translate: 0 -4px; }
+                #skills .sdlc-card:hover .sdlc-scene > g { translate: 0 -4px; }
+                #skills .sdlc-card:hover .sdlc-handoff i,
+                .featured-project .feature-link:hover { translate: 4px -2px; }
+            }
+        }
+    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Jitendra Chouhan",
+      "url": "https://optimistdearth.com/",
+      "image": "https://optimistdearth.com/images/profile_pic.png",
+      "jobTitle": "Senior Software Engineer | PHP Developer | Team Lead",
+      "sameAs": ["https://www.linkedin.com/in/jitendrawp/"]
+    }
+    </script>
 </head>
 <body>
     <canvas class="code-ambient" aria-hidden="true"></canvas>
@@ -49,7 +164,7 @@
                 <div class="badge"><span class="dot"></span> Independent developer · Working worldwide</div>
                 <h1>Senior PHP &amp;<br>WordPress<br>developer<span class="period">.</span></h1>
                 <p>I’m Jitendra Chouhan, a developer and team lead with 9+ years of experience. I build custom websites, property search tools and business applications for companies and digital agencies, and support them after launch.</p>
-                <div class="hero-actions"><a href="#contact" class="btn primary">Discuss your project ↓</a><a href="#projects" class="btn">Explore my work ↓</a></div>
+                <div class="hero-actions"><a href="#contact" class="btn primary">Discuss your project ↓</a><a href="#projects" class="btn">Explore my work <span aria-hidden="true">↓</span></a></div>
             </div>
             <a class="feature" href="services/mls-idx-integrations/">
               <img src="images/somirealty.com.png" alt="Somi Realty property search homepage" fetchpriority="high">
@@ -70,32 +185,41 @@
 
             <div class="grid">
 
-                <article class="card project project-1"><a class="project-thumbnail" href="https://somirealty.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Somi Realty Inc. (opens in new tab)"><div class="screenshot-frame"><span class="browser-dots" aria-hidden="true">● ● ●</span><span class="screenshot-url">somirealty.com</span></div><img src="images/somirealty.com.png" alt="Somi Realty Inc. website screenshot" loading="lazy" decoding="async" data-fallback="Somi Realty Inc. — preview unavailable"><span class="thumbnail-action" aria-hidden="true">VIEW PROJECT ↗</span></a><h3>Somi Realty Inc.</h3>
-                    <p>I worked on this property search platform during a full-time assignment with Somi Realty through Dean Infotech.</p>
-                    <a href="https://somirealty.com" target="_blank" rel="noopener noreferrer">Visit Somi Realty Inc. ↗</a></article>
+                <article class="card project project-1 featured-project"><a class="project-thumbnail" href="https://somirealty.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Somi Realty Inc. (opens in new tab)"><div class="screenshot-frame"><span class="browser-dots" aria-hidden="true">● ● ●</span><span class="screenshot-url">somirealty.com</span></div><img src="images/somirealty.com.png" alt="Somi Realty Inc. website screenshot" loading="lazy" decoding="async" data-fallback="Somi Realty Inc. — preview unavailable"><span class="thumbnail-action" aria-hidden="true">VIEW PROJECT ↗</span></a>
+                    <div class="feature-copy">
+                        <p class="feature-category">Featured project · Real estate</p>
+                        <h3>Somi Realty Inc.</h3>
+                        <p>During my full-time assignment with Somi Realty through Dean Infotech, I worked on a property search platform where buyers can browse MLS listings and inquire about homes.</p>
+                        <p>MLS / IDX integration · Property listings · Lead capture</p>
+                        <a class="feature-link" href="https://somirealty.com" target="_blank" rel="noopener noreferrer">Visit Somi Realty ↗</a>
+                    </div>
+                </article>
 
                 <article class="card project project-2"><a class="project-thumbnail" href="https://qralventures.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Qral Ventures (opens in new tab)"><div class="screenshot-frame"><span class="browser-dots" aria-hidden="true">● ● ●</span><span class="screenshot-url">qralventures.com</span></div><img src="images/qralventures.com.png" alt="Qral Ventures website screenshot" loading="lazy" decoding="async" data-fallback="Qral Ventures — preview unavailable"><span class="thumbnail-action" aria-hidden="true">VIEW PROJECT ↗</span></a><h3>Qral Ventures</h3>
                     <p>I built this healthcare investment site as part of my full-time Qral assignment through Dean Infotech.</p>
                     <a href="https://qralventures.com/" target="_blank" rel="noopener noreferrer">Visit Qral Ventures ↗</a></article>
 
                 <article class="card project project-3"><a class="project-thumbnail" href="https://bluedotbio.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Bluedot Bio (opens in new tab)"><div class="screenshot-frame"><span class="browser-dots" aria-hidden="true">● ● ●</span><span class="screenshot-url">bluedotbio.com</span></div><img src="images/bluedotbio.com.png" alt="Bluedot Bio website screenshot" loading="lazy" decoding="async" data-fallback="Bluedot Bio — preview unavailable"><span class="thumbnail-action" aria-hidden="true">VIEW PROJECT ↗</span></a><h3>Bluedot Bio</h3>
-                    <p>A biotechnology website presenting drug development programs and research platforms.</p>
+                    <p>A biotechnology website presenting drug development programs and platform technologies for prevalent diseases.</p>
                     <a href="https://bluedotbio.com" target="_blank" rel="noopener noreferrer">Visit Bluedot Bio ↗</a></article>
 
                 <article class="card project project-4"><a class="project-thumbnail" href="https://qral.com" target="_blank" rel="noopener noreferrer" aria-label="Visit Qral Group (opens in new tab)"><div class="screenshot-frame"><span class="browser-dots" aria-hidden="true">● ● ●</span><span class="screenshot-url">qral.com</span></div><img src="images/qral.com.png" alt="Qral Group website screenshot" loading="lazy" decoding="async" data-fallback="Qral Group — preview unavailable"><span class="thumbnail-action" aria-hidden="true">VIEW PROJECT ↗</span></a><h3>Qral Group</h3>
                     <p>I developed Qral Group’s corporate website while assigned full-time to Qral by my employer, Dean Infotech.</p>
                     <a href="https://qral.com" target="_blank" rel="noopener noreferrer">Visit Qral Group ↗</a></article>
+                <article class="card project project-11"><a class="project-thumbnail project-thumbnail-brand" href="https://oralbluecare.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Oral Blue Care (opens in new tab)"><span class="brand-preview" aria-hidden="true"><span class="brand-preview-kicker">ORAL CARE · ORAL BLUE</span><strong>Thoughtful<br>oral care.</strong><span class="brand-preview-footer">ORALBLUECARE.COM <span>↗</span></span></span></a><h3>Oral Blue Care</h3>
+                    <p>Consumer oral-care brand offering fluoride-free toothpaste and mouthwash.</p>
+                    <a href="https://oralbluecare.com/" target="_blank" rel="noopener noreferrer">Visit Oral Blue Care ↗</a></article>
 
                 <article class="card project project-5"><a class="project-thumbnail" href="https://ikaikatherapeutics.com" target="_blank" rel="noopener noreferrer" aria-label="Visit ikaika Therapeutics (opens in new tab)"><div class="screenshot-frame"><span class="browser-dots" aria-hidden="true">● ● ●</span><span class="screenshot-url">ikaikatherapeutics.com</span></div><img src="images/ikaikatherapeutics.com.png" alt="ikaika Therapeutics website screenshot" loading="lazy" decoding="async" data-fallback="ikaika Therapeutics — preview unavailable"><span class="thumbnail-action" aria-hidden="true">VIEW PROJECT ↗</span></a><h3>ikaika Therapeutics</h3>
                     <p>An introduction to the science behind anti-fibrotic biologics.</p>
                     <a href="https://ikaikatherapeutics.com" target="_blank" rel="noopener noreferrer">Visit ikaika Therapeutics ↗</a></article>
 
                 <article class="card project project-6"><a class="project-thumbnail" href="https://windowtx.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Window Therapeutics (opens in new tab)"><div class="screenshot-frame"><span class="browser-dots" aria-hidden="true">● ● ●</span><span class="screenshot-url">windowtx.com</span></div><img src="images/windowtx.com.png" alt="Window Therapeutics website screenshot" loading="lazy" decoding="async" data-fallback="Window Therapeutics — preview unavailable"><span class="thumbnail-action" aria-hidden="true">VIEW PROJECT ↗</span></a><h3>Window Therapeutics</h3>
-                    <p>A biotech site explaining the company’s approach to therapeutic development.</p>
+                    <p>A biotech website explaining targeted approaches to cancer treatment.</p>
                     <a href="https://windowtx.com/" target="_blank" rel="noopener noreferrer">Visit Window Therapeutics ↗</a></article>
 
                 <article class="card project project-8"><a class="project-thumbnail" href="https://caeruslabs.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Caerus Labs (opens in new tab)"><div class="screenshot-frame"><span class="browser-dots" aria-hidden="true">● ● ●</span><span class="screenshot-url">caeruslabs.com</span></div><img src="images/caeruslabs.com.png" alt="Caerus Labs website screenshot" loading="lazy" decoding="async" data-fallback="Caerus Labs — preview unavailable"><span class="thumbnail-action" aria-hidden="true">VIEW PROJECT ↗</span></a><h3>Caerus Labs</h3>
-                    <p>A guide to research services for organizations seeking specialist support.</p>
+                    <p>A guide to contract research services and vivarium access.</p>
                     <a href="https://caeruslabs.com/" target="_blank" rel="noopener noreferrer">Visit Caerus Labs ↗</a></article>
                 <article class="card project project-9"><a class="project-thumbnail" href="https://www.detectivegroup.in/" target="_blank" rel="noopener noreferrer" aria-label="Visit Detective Group (opens in new tab)"><div class="screenshot-frame"><span class="browser-dots" aria-hidden="true">● ● ●</span><span class="screenshot-url">www.detectivegroup.in</span></div><img src="images/detectivegroup.in.png" alt="Detective Group website screenshot" loading="lazy" decoding="async" data-fallback="Detective Group — preview unavailable"><span class="thumbnail-action" aria-hidden="true">VIEW PROJECT ↗</span></a><h3>Detective Group</h3>
                     <p>A directory of confidential investigation services for prospective clients.</p>
@@ -118,16 +242,16 @@
                 <p>You work directly with me. I start with the task your customer or staff member needs to complete and agree on a first milestone you can review.</p>
                 </div>
                 <div class="card">
-                <p>I build custom WordPress themes and plugins, PHP applications, MySQL dashboards and REST APIs.</p>
+                <p>I build custom WordPress themes and plugins, PHP applications, MySQL dashboards and REST APIs. My PHP experience includes CodeIgniter and Symfony.</p>
                 </div>
                 <div class="card">
-                <p>I use AI tools to draft documentation and explore implementation options. I review changes before they reach your codebase.</p>
+                <p>I work with existing and legacy codebases, tracing business logic before changing a feature. I use AI tools for documentation and implementation options, then review and test the changes.</p>
                 </div>
                 <div class="card">
                 <p>As a team lead, I coordinate developers, review code and keep clients informed about release decisions.</p>
                 </div>
                 <div class="card">
-                <p><a href="#experience">Work history ↓</a> · <a href="#skills">Technical skills ↓</a></p>
+                <p><a href="#experience">Work history ↓</a> · <a href="#skills">Technical skills ↓</a> · <a href="#ai-development">AI workflow ↓</a></p>
                 </div>
             </div>
         </div>
@@ -204,22 +328,23 @@
         <h2 class="section-title kinetic-title kinetic-skills"><span class="section-index">Technical skills</span><span class="kinetic-lines"><span class="kinetic-line">Skills across the</span><span class="kinetic-line">software lifecycle.</span></span></h2>
         <p class="section-sub">From the first requirement to a healthy production system. Each phase has its own tools and skills, with clear handoffs between them.</p>
 
-        <ol class="sdlc-timeline" aria-label="Software lifecycle from discovery and planning through operations">
-            <li class="sdlc-step" data-stage="discover" data-step="01">
+        <ul class="phase-jump" aria-label="Jump to a lifecycle phase"><li><a href="#phase-discover">Plan</a></li><li><a href="#phase-design">Design</a></li><li><a href="#phase-build">Build</a></li><li><a href="#phase-integrate">Integrate</a></li><li><a href="#phase-verify">Verify</a></li><li><a href="#phase-deploy">Deploy</a></li><li><a href="#phase-operate">Operate</a></li></ul>
+            <ol class="sdlc-timeline" aria-label="Software lifecycle from discovery and planning through operations">
+            <li class="sdlc-step" id="phase-discover" tabindex="-1" data-stage="discover" data-step="01">
                 <article class="sdlc-card">
                     <header class="sdlc-copy"><span class="sdlc-phase-label">PHASE 01</span><h3>Discover &amp; plan</h3><p>Clarify the problem and set product priorities.</p><div class="sdlc-handoff"><span>HANDOFF</span><strong>Prioritized product brief</strong><i aria-hidden="true">↗</i></div></header>
                     <svg class="sdlc-scene" viewBox="0 0 220 142" role="img" aria-label="Product brief with requirements, notes and a prioritized decision"><path class="sdlc-subtle" d="M32 24h144M32 120h144"/><path class="sdlc-paper" d="M58 17h83l23 23v76H58z"/><path class="sdlc-outline" d="M141 17v24h23"/><path class="sdlc-detail" d="M73 52h58M73 63h48M73 75h53M73 87h35"/><circle class="sdlc-soft" cx="143" cy="84" r="20"/><circle class="sdlc-outline" cx="143" cy="84" r="14"/><path class="sdlc-detail" d="m153 94 12 12m-27-23h10m-5-5v10"/><path class="sdlc-surface" d="M25 54h25v27H25z"/><path class="sdlc-detail" d="M31 62h13m-13 6h9"/></svg>
                     <div class="sdlc-skills"><section class="sdlc-skill-group"><h4>Product direction</h4><ul><li>Product Ownership</li><li>Feature Planning</li><li>Client Requirements</li></ul></section></div>
                 </article><svg class="sdlc-arrow" viewBox="0 0 42 32" aria-hidden="true"><path d="M21 2v24m-8-8 8 8 8-8"/></svg>
             </li>
-            <li class="sdlc-step" data-stage="design" data-step="02">
+            <li class="sdlc-step" id="phase-design" tabindex="-1" data-stage="design" data-step="02">
                 <article class="sdlc-card">
                     <header class="sdlc-copy"><span class="sdlc-phase-label">PHASE 02</span><h3>Design</h3><p>Shape the experience across screen sizes.</p><div class="sdlc-handoff"><span>HANDOFF</span><strong>Approved screen blueprint</strong><i aria-hidden="true">↗</i></div></header>
                     <svg class="sdlc-scene" viewBox="0 0 220 142" role="img" aria-label="Desktop and mobile wireframes showing the same responsive page"><rect class="sdlc-surface" x="20" y="22" width="139" height="91" rx="4"/><path class="sdlc-outline" d="M20 36h139M67 120h44m-22-7v7"/><path class="sdlc-detail" d="M31 48h45m-45 8h64m-64 8h54"/><rect class="sdlc-paper" x="108" y="45" width="39" height="56" rx="2"/><path class="sdlc-detail" d="M115 54h25m-25 7h25m-25 7h17m-17 15h25m-25 7h20"/><path class="sdlc-subtle" d="M161 63h22m-7-7 7 7-7 7"/><rect class="sdlc-surface" x="183" y="40" width="23" height="60" rx="4"/><path class="sdlc-detail" d="M188 50h13m-13 7h13m-13 7h9m-9 25h13"/><circle class="sdlc-signal" cx="194" cy="93" r="2"/></svg>
                     <div class="sdlc-skills"><section class="sdlc-skill-group"><h4>Responsive experience</h4><ul><li>Responsive Design</li></ul></section></div>
                 </article><svg class="sdlc-arrow" viewBox="0 0 42 32" aria-hidden="true"><path d="M21 2v24m-8-8 8 8 8-8"/></svg>
             </li>
-            <li class="sdlc-step" data-stage="build" data-step="03">
+            <li class="sdlc-step" id="phase-build" tabindex="-1" data-stage="build" data-step="03">
                 <article class="sdlc-card">
                     <header class="sdlc-copy"><span class="sdlc-phase-label">PHASE 03</span><h3>Build</h3><p>Implement the application, data and interface.</p><div class="sdlc-handoff"><span>HANDOFF</span><strong>Working application build</strong><i aria-hidden="true">↗</i></div></header>
                     <svg class="sdlc-scene" viewBox="0 0 220 142" role="img" aria-label="A code editor building an application that reads and writes to a database"><rect class="sdlc-surface" x="17" y="20" width="130" height="99" rx="4"/><path class="sdlc-outline" d="M17 37h130"/><circle class="sdlc-signal" cx="29" cy="29" r="2.5"/><circle class="sdlc-soft" cx="38" cy="29" r="2.5"/><circle class="sdlc-soft" cx="47" cy="29" r="2.5"/><path class="sdlc-detail" d="m39 53-9 7 9 7m27-14 9 7-9 7m15-14-6 16m12-12h30m-30 10h21m-53 17h62m-62 9h42"/><path class="sdlc-signal" d="M131 77h12v25h-12z"/><path class="sdlc-outline" d="M160 71c0-6 41-6 41 0v39c0 6-41 6-41 0z"/><ellipse class="sdlc-outline" cx="180.5" cy="71" rx="20.5" ry="6"/><path class="sdlc-subtle" d="M160 84c0 6 41 6 41 0m-41 13c0 6 41 6 41 0"/><path class="sdlc-detail" d="M147 91h10m-4-4 4 4-4 4"/></svg>
@@ -230,28 +355,28 @@
                     </div>
                 </article><svg class="sdlc-arrow" viewBox="0 0 42 32" aria-hidden="true"><path d="M21 2v24m-8-8 8 8 8-8"/></svg>
             </li>
-            <li class="sdlc-step" data-stage="integrate" data-step="04">
+            <li class="sdlc-step" id="phase-integrate" tabindex="-1" data-stage="integrate" data-step="04">
                 <article class="sdlc-card">
                     <header class="sdlc-copy"><span class="sdlc-phase-label">PHASE 04</span><h3>Integrate</h3><p>Connect the product to services and data.</p><div class="sdlc-handoff"><span>HANDOFF</span><strong>Integrated system</strong><i aria-hidden="true">↗</i></div></header>
                     <svg class="sdlc-scene" viewBox="0 0 220 142" role="img" aria-label="An application hub connected to listings, maps, analytics, email and verification services"><rect class="sdlc-surface" x="81" y="48" width="58" height="48" rx="8"/><path class="sdlc-detail" d="M93 62h34m-34 9h23m-23 9h29"/><path class="sdlc-subtle" d="M81 72H49m90 0h32M110 48V25m0 71v20M81 56 58 39m81 34 23-34m-81 34-23 20m81-20 23 20"/><path class="sdlc-surface" d="M25 25h31v27H25zM164 20c0-10 8-17 18-17s18 7 18 17c0 13-18 31-18 31s-18-18-18-31zM24 91h34v29H24zM163 95h37v25h-37z"/><path class="sdlc-detail" d="M31 34h6m6 0h6m-18 7h6m6 0h6m-18 7h15m11 12h11m110-42h14m-7-7v14m-20 24h10m-8-4v8m-84 31v18m-5-6 5 6 5-6m64-2h34m-34 7 17 12 17-12"/><circle class="sdlc-signal" cx="110" cy="72" r="4"/></svg>
                     <div class="sdlc-skills"><section class="sdlc-skill-group"><h4>APIs &amp; integrations</h4><ul><li>REST APIs</li><li>MLS / IDX Integration</li><li>Google Maps API</li><li>Google Analytics</li><li>reCAPTCHA</li><li>Mailchimp</li></ul></section></div>
                 </article><svg class="sdlc-arrow" viewBox="0 0 42 32" aria-hidden="true"><path d="M21 2v24m-8-8 8 8 8-8"/></svg>
             </li>
-            <li class="sdlc-step" data-stage="verify" data-step="05">
+            <li class="sdlc-step" id="phase-verify" tabindex="-1" data-stage="verify" data-step="05">
                 <article class="sdlc-card">
                     <header class="sdlc-copy"><span class="sdlc-phase-label">PHASE 05</span><h3>Verify</h3><p>Test behavior and review code changes.</p><div class="sdlc-handoff"><span>HANDOFF</span><strong>Verified release candidate</strong><i aria-hidden="true">↗</i></div></header>
                     <svg class="sdlc-scene" viewBox="0 0 220 142" role="img" aria-label="A QA checklist catches defects before the release is approved"><rect class="sdlc-paper" x="29" y="18" width="99" height="108" rx="3"/><path class="sdlc-outline" d="M50 18v-6h57v6"/><path class="sdlc-detail" d="m43 43 5 5 9-11m8 8h49m-68 19 5 5 9-11m8 8h49m-68 19 5 5 9-11m8 8h31"/><circle class="sdlc-soft" cx="156" cy="75" r="31"/><circle class="sdlc-outline" cx="156" cy="75" r="23"/><path class="sdlc-detail" d="m144 75 8 8 17-19"/><path class="sdlc-surface" d="m186 45 12-11 11 12-12 11z"/><path class="sdlc-detail" d="m193 46 5 5m0-5-5 5"/><path class="sdlc-subtle" d="M128 117h62m-8-6 8 6-8 6"/></svg>
                     <div class="sdlc-skills"><section class="sdlc-skill-group"><h4>Quality checks</h4><ul><li>QA &amp; Testing</li><li>AI Code Review</li></ul></section></div>
                 </article><svg class="sdlc-arrow" viewBox="0 0 42 32" aria-hidden="true"><path d="M21 2v24m-8-8 8 8 8-8"/></svg>
             </li>
-            <li class="sdlc-step" data-stage="deploy" data-step="06">
+            <li class="sdlc-step" id="phase-deploy" tabindex="-1" data-stage="deploy" data-step="06">
                 <article class="sdlc-card">
                     <header class="sdlc-copy"><span class="sdlc-phase-label">PHASE 06</span><h3>Deploy</h3><p>Release a verified build to production.</p><div class="sdlc-handoff"><span>HANDOFF</span><strong>Live release</strong><i aria-hidden="true">↗</i></div></header>
                     <svg class="sdlc-scene" viewBox="0 0 220 142" role="img" aria-label="A verified build passes through a release gate to production servers"><path class="sdlc-subtle" d="M26 70h58m54 0h54"/><rect class="sdlc-surface" x="15" y="48" width="50" height="43" rx="4"/><path class="sdlc-detail" d="M24 58h30m-30 9h20m-20 9h25"/><circle class="sdlc-signal" cx="53" cy="83" r="3"/><path class="sdlc-surface" d="M86 52h44v37H86z"/><path class="sdlc-detail" d="m96 70 8 8 17-19"/><rect class="sdlc-surface" x="151" y="29" width="52" height="88" rx="4"/><path class="sdlc-outline" d="M151 57h52m-52 28h52"/><circle class="sdlc-signal" cx="161" cy="43" r="3"/><circle class="sdlc-signal" cx="161" cy="72" r="3"/><circle class="sdlc-signal" cx="161" cy="101" r="3"/><path class="sdlc-detail" d="M170 43h23m-23 29h23m-23 29h23M68 70h13m49 0h12"/></svg>
                     <div class="sdlc-skills"><section class="sdlc-skill-group"><h4>Hosting &amp; release</h4><ul><li>Linux</li><li>cPanel</li><li>FTP / File Deployment</li><li>Apache / .htaccess</li></ul></section></div>
                 </article><svg class="sdlc-arrow" viewBox="0 0 42 32" aria-hidden="true"><path d="M21 2v24m-8-8 8 8 8-8"/></svg>
             </li>
-            <li class="sdlc-step" data-stage="operate" data-step="07">
+            <li class="sdlc-step" id="phase-operate" tabindex="-1" data-stage="operate" data-step="07">
                 <article class="sdlc-card">
                     <header class="sdlc-copy"><span class="sdlc-phase-label">PHASE 07</span><h3>Operate &amp; maintain</h3><p>Support production and improve existing systems.</p><div class="sdlc-handoff"><span>HANDOFF</span><strong>Health insights for the next plan</strong><i aria-hidden="true">↗</i></div></header>
                     <svg class="sdlc-scene" viewBox="0 0 220 142" role="img" aria-label="Production monitoring tracks system health and support issues"><rect class="sdlc-surface" x="20" y="20" width="126" height="91" rx="4"/><path class="sdlc-outline" d="M20 38h126"/><circle class="sdlc-signal" cx="31" cy="29" r="2.5"/><circle class="sdlc-soft" cx="40" cy="29" r="2.5"/><path class="sdlc-subtle" d="M33 91h100M33 72h100M33 53h100"/><path class="sdlc-detail" d="M34 82h17l8-19 11 26 12-20 10 13h13l9-18 8 13h11"/><path class="sdlc-surface" d="M170 49a28 28 0 1 1-8 37"/><path class="sdlc-detail" d="M157 86v-13h13m-4-18-8 10 7 3-5 14"/><path class="sdlc-outline" d="M162 42v-9h18m-5-6 6 6-6 6"/></svg>
@@ -269,10 +394,34 @@
     </div>
 </section>
 
+    <section id="ai-development" class="workflow-section">
+        <div class="container">
+            <h2 class="section-title"><span class="section-index">AI-assisted development</span>AI tools, with<br>engineering oversight.</h2>
+            <p class="section-sub">I use Claude Pro, ChatGPT, OpenAI Codex and Gemini to accelerate implementation, debugging and code review while maintaining engineering oversight.</p>
+            <div class="workflow-grid">
+                <ol class="workflow-steps">
+                    <li><strong>Understand</strong><span>Clarify requirements and inspect the application, dependencies and business logic.</span></li>
+                    <li><strong>Contextualize</strong><span>Give AI tools relevant project context and specific implementation instructions, including questions about unfamiliar technical approaches.</span></li>
+                    <li><strong>Implement and inspect</strong><span>Use AI to assist with changes, then review the code and file differences for gaps or incorrect behavior.</span></li>
+                    <li><strong>Debug and validate</strong><span>Investigate issues, test the actual application and deploy changes through the established workflow.</span></li>
+                </ol>
+                <div class="workflow-context">
+            <div class="hero-art" aria-label="Illustration of connected design, code, and delivery layers" role="img">
+                <div class="art-label"><span class="dot"></span> FROM FIRST IDEA TO FINAL BUILD</div>
+                <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+                <div class="art-cross cross-one">+</div><div class="art-cross cross-two">+</div>
+                <div class="stack-layer layer-back"><span>01 / THINK</span><b>Understand context.</b><i>Requirements → working software</i></div>
+                <div class="stack-layer layer-middle"><span>02 / BUILD</span><b>&lt;make it work /&gt;</b><i>PHP · WordPress · APIs</i></div>
+                <div class="stack-layer layer-front"><span>03 / DELIVER</span><b>Made to matter<span>↗</span></b><i>Products with purpose.</i></div>
+                <div class="art-footer"><span>CREATIVE MIND. ENGINEERING DISCIPLINE.</span><span>JC—01</span></div>
+            </div>
+                <aside class="workflow-note"><h3>Developer-led delivery</h3><p>I understand existing codebases, question output that does not fit the requirements and validate the result before it reaches the application. AI is part of my software development workflow, not a substitute for engineering judgment.</p></aside></div>
+            </div>
+        </div>
+    </section>
 
-
-<section id="contact"><div class="container">
-<h2>Discuss your project</h2><p>What would you like to build or improve? Include a link, your preferred timeline and a budget range if you have one.</p>
+    <section id="contact"><div class="container">
+<h2>Discuss your project</h2><p>I’m open to client projects and remote technical lead roles. What would you like to build or improve? Include a link, your preferred timeline and a budget range if you have one.</p>
 <div class="hero-actions"><a class="btn primary" href="mailto:jitendraearth27@gmail.com?subject=Project%20inquiry&amp;body=Hi%20Jitendra%2C%0A%0AWhat%20would%20you%20like%20to%20build%20or%20improve%3F%0A%0AWebsite%20or%20project%20link%3A%20%0ATarget%20date%3A%20%0ABudget%20range%3A%20%0A%0A">Open email draft ↗</a><a class="btn" href="https://www.linkedin.com/in/jitendrawp/">Message on LinkedIn ↗</a></div>
 <p>Or email <a href="mailto:jitendraearth27@gmail.com">jitendraearth27@gmail.com</a></p></div></section>    </main>
     <footer>
